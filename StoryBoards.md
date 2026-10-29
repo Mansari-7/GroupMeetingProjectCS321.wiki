@@ -13,7 +13,7 @@ In our app, the user will input the course that they are struggling with and the
 
 [consolidated storyboard.PDF](https://github.com/user-attachments/files/34112900/consolidated.storyboard.PDF)
 
-### Storyboard (Ryan)
+### See Why a Study Group Matches My Search (Ryan)
 **Persona:** Ryan is a GMU student studying computer science and is looking for a group to study for the CS 310 midterm. He is free Tue/Thu 2-5PM.
 **Goal:** Find one open study group that fits his schedule before the midterm.
 
