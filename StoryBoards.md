@@ -4,7 +4,7 @@
 
 In our app, the user will input the course that they are struggling with and then view the study groups that are available and then get a confirmation and then be able to talk to people.
 
-[Mahad's Storyboard.pdf](https://github.com/user-attachments/files/34141651/Mahad.s.Storyboard.pdf)
+[Mahad's Storyboard (1).pdf](https://github.com/user-attachments/files/34444707/Mahad.s.Storyboard.1.pdf)
 
 [Hajar_Study_Group_Storyboard.pdf](https://github.com/user-attachments/files/34141802/Hajar_Study_Group_Storyboard.pdf)
 
