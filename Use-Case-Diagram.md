@@ -77,3 +77,5 @@
 - **Goal:** Agree on when the group meets.
 - **Flow:** A member proposes meeting times, others vote or confirm, and the system shows the schedule and sends reminders.
 - **Outcome:** The group has a confirmed meeting time.
+
+After Sprint 1
