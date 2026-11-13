@@ -20,3 +20,17 @@ In our app, the user will input the course that they are struggling with and the
 <img width="1000" height="700" alt="Without Feature-1" src="https://github.com/user-attachments/assets/d207d2a7-2ec9-4fba-80d9-3257af433d8e" />
 
 <img width="1000" height="700" alt="With Feature-1" src="https://github.com/user-attachments/assets/73fccd4a-c63b-4dc3-9bf5-71719d5e2bdd" />
+
+## How the Storyboards Helped Our Development
+
+The storyboards helped our team understand how GMU students would interact with the Study Session Finder application. Each storyboard showed a different situation where students might need help finding a study group, comparing available groups, or choosing one that fits their preferences.
+
+The individual storyboards also helped us identify important features for the application, such as searching by course, checking meeting times, viewing group capacity, and joining a study group. The consolidated storyboard brought these ideas together and helped the team agree on the main user experience.
+
+During development, we used these ideas to guide our frontend design. We developed a PreferencesBar component where students can select their preferred course, group capacity, location, and meeting time. We also developed a ResultsDisplay component that shows sample study groups with their course information, meeting details, capacity, and compatibility scores.
+
+Ryan's storyboard especially highlights the importance of helping students compare study groups without opening each group individually. This relates to our decision to display useful group information directly in the results.
+
+The storyboards represent the intended user experience, while our implementation focused on building the main frontend components and preparing the backend and database structure. Automatic matching, compatibility scoring, and group joining were additional features that required further integration.
+
+Overall, the storyboards helped our team connect the students' needs with our design decisions and development priorities.
