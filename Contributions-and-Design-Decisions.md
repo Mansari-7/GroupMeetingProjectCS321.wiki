@@ -1,5 +1,26 @@
-Describe how the work was distributed for development purposes and mention who
-implemented each piece and based on which design documents and their source code.
-
-If multiple people have worked on one piece, document the % of contribution of each
-member with respect to that piece.
+# Contributions and Design Decisions
+## Distribution of Work
+Our team divided the Study Session Finder project into different tasks so that each member could contribute to the development, design, and documentation of the application.
+### Mahad Ansari
+Mahad coordinated the team's work and helped manage the GitHub repository. He worked on the database and the functionality for searching study groups based on user preferences. He also helped organize tasks, review contributions, and make decisions about the project's overall direction.
+### Brian Le
+Brian set up the Next.js application and worked on the backend structure. His responsibilities included database search functionality and supporting the connection between the application and the stored study group information.
+### Ryan Anderson
+Ryan worked on the backend API and connecting the frontend with server actions and database operations. He also contributed to the GitHub Wiki and project documentation.
+### Sulabh Pant
+Sulabh worked on the JoinGroup functionality and its related SQL operations. He was also involved in planning how compatibility scores would be calculated to evaluate study groups against student preferences.
+### Hajar Bouaicha
+Hajar developed the ResultsDisplay component, which displays available study groups and their information. She also updated the PreferencesBar component to store selected preferences using React state and added an Apply button for submitting those selections.
+Hajar contributed a user story, storyboard, research comparing SQLite and PostgreSQL, and four UML diagrams: a conceptual class diagram, a detailed design diagram, a sequence diagram for finding study groups, and a sequence diagram for joining study groups. She also worked on the final project documentation.
+## Design Decisions
+Our team organized the application into frontend, backend, and database responsibilities. This design made it easier for team members to work on separate features while keeping the overall application organized.
+We used React to build the user interface and Next.js to support frontend and backend functionality. We chose SQLite for database storage because it is lightweight and suitable for the size and requirements of our project.
+The PreferencesBar component was designed around four student preferences: group capacity, location, course, and meeting time. These preferences provide the information needed to search for suitable study groups.
+The ResultsDisplay component was designed to present study group information clearly, including the group name, number of members, and compatibility score. Compatibility scoring was included in the design to help students compare available study groups.
+The JoinGroup functionality was designed to allow students to join available groups while considering group capacity and membership information.
+We also used UML diagrams to document the system's structure and behavior. The conceptual class diagram shows the main entities and their relationships. The detailed design diagram describes the application's components, while the sequence diagrams show the interactions involved in finding and joining study groups.
+## Shared Development
+Our team divided responsibilities across the user interface, database, search functionality, compatibility scoring, group membership, and documentation.
+Mahad and Brian were responsible for database search functionality. Ryan was responsible for connecting frontend interactions with server actions and database operations. Sulabh was responsible for JoinGroup functionality and related SQL operations. Hajar handled the frontend portion of SubmitPreferences and contributed to the project documentation.
+We used GitHub issues, branches, and pull requests to organize our work and review contributions. This allowed us to develop separate parts of the application while following a shared design.
+Our main design goal was to keep the user interface, application logic, and database responsibilities separate. The UML diagrams documented these relationships and the interactions needed for students to submit preferences, find compatible study groups, and join study sessions.
