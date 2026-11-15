@@ -8,8 +8,6 @@ function Room() {
 
   return (
     <div>
-      <h2>Calculus Study Room</h2>
-
       <button onClick={() => setJoined(true)}>
         {joined ? "Joined" : "Join Room"}
       </button>
