@@ -1,6 +1,6 @@
-## **Button Event Handling**
+## **Event Handling**
 
-React.js allows you to import usestate to handle event handling for buttons. Below is an example of how to use buttons.
+React.js allows you to import useState to handle event handling. Below is an example of how to utilize event handling for buttons.
 
 
 ```
