@@ -3,7 +3,8 @@
 React.js allows you to import usestate to handle event handling for buttons. Below is an example of how to use buttons.
 import { useState } from "react";
 
-```function Room() {
+```
+function Room() {
   const [joined, setJoined] = useState(false);
 
   return (
@@ -13,7 +14,8 @@ import { useState } from "react";
       </button>
     </div>
   );
-}```
+}
+```
 
 When the user presses the join button, the button text changes from "Join Room" to "Joined", indicating the user has joined.
 
