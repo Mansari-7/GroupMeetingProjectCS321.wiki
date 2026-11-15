@@ -1,19 +1,19 @@
 **Button Event Handling**
 
 React.js allows you to import usestate to handle event handling for buttons. Below is an example of how to use buttons.
-`import { useState } from "react";`
+import { useState } from "react";
 
-`function Room() {`
-  `const [joined, setJoined] = useState(false);`
+```function Room() {
+  const [joined, setJoined] = useState(false);
 
-  `return (`
-    `<div>`
-      `<button onClick={() => setJoined(true)}>`
-        `{joined ? "Joined" : "Join Room"}`
-      `</button>`
-    `</div>`
-  `);`
-`}`
+  return (
+    <div>
+      <button onClick={() => setJoined(true)}>
+        {joined ? "Joined" : "Join Room"}
+      </button>
+    </div>
+  );
+}```
 
 When the user presses the join button, the button text changes from "Join Room" to "Joined", indicating the user has joined.
 
