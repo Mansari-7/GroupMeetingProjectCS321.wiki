@@ -76,7 +76,7 @@ const GROUPS = [
 ];
 ```
 
-You can pass in an argument to a SessionResult component, so you can display the results based on what groups you have.
+We can use .map() and pass in an argument to a SessionResult component, so you can display the results based on what groups you have.
 ```
 {groups.map((group) => (
 <SessionResult
