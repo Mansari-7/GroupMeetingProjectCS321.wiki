@@ -84,7 +84,7 @@ group={group}
 ))}
 ```
 
-We can then make a useState() using the placeholder data to update the "state" of a group, so the results are updated and displayed in a certain way instantly. You can modify or retrieve data from the underlying groups array without using useState(), but React will not know to update your display based on that updated array.
+We can then make a useState() using the placeholder data to update the "state" of a group, so the results are updated and displayed in a certain way instantly. You can modify or retrieve data from the underlying groups array without using useState(), but it will not update the DOM by itself and React will not know to update your display based on that updated array.
 ```
 const [groups, setGroups] = useState(GROUPS);
 ```
