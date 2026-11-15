@@ -1,7 +1,6 @@
 ## **Event Handling**
 
-React.js allows you to import useState to handle event handling. Below is an example of how to utilize event handling for buttons.
-
+React.js allows you to import useState to handle event handling. Below is an example of how to utilize event handling for buttons. You do not manually update the DOM, as that is automatically handled.
 
 ```
 import { useState } from "react";
