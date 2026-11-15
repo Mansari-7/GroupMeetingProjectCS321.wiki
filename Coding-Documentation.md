@@ -1,4 +1,4 @@
-# **Button Event Handling**
+## **Button Event Handling**
 
 React.js allows you to import usestate to handle event handling for buttons. Below is an example of how to use buttons.
 
@@ -21,7 +21,7 @@ function Room() {
 
 When the user presses the join button, the button text changes from "Join Room" to "Joined", indicating the user has joined.
 
-# **ArrayList of Study Sessions**
+## **ArrayList of Study Sessions**
 
 .map() is a JavaScript array method that goes through every element and produces a new array of results.
 Below is an example of how to use the .map() function.
