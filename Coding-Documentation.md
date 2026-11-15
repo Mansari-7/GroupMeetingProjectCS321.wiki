@@ -170,3 +170,18 @@ INSERT OR IGNORE INTO SESSION_TOPIC (SessionID, TopicName) VALUES
   (3, 'Memory Management');
 `);
 ```
+
+## **Retrieving Data from Database**
+
+Inside actions.js, we can define server actions to execute queries from the database and retrieve data.
+```
+import {db} from "@/app/db";
+
+export async function getSessions() {
+	const sessions = db.prepare(`
+		SELECT * FROM SESSION_RESULT
+	`).all();
+
+	return sessions;
+}
+```
