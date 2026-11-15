@@ -1,9 +1,11 @@
 **Button Event Handling**
 
 React.js allows you to import usestate to handle event handling for buttons. Below is an example of how to use buttons.
-import { useState } from "react";
+
 
 ```
+import { useState } from "react";
+
 function Room() {
   const [joined, setJoined] = useState(false);
 
@@ -23,14 +25,17 @@ When the user presses the join button, the button text changes from "Join Room" 
 
 .map() is a JavaScript array method that goes through every element and produces a new array of results.
 Below is an example of how to use the .map() function.
-`const numbers = [1, 2, 3];
+```
+const numbers = [1, 2, 3];
 
 const doubled = numbers.map((num) => num * 2);
 
-// doubled = [2, 4, 6]`
+// doubled = [2, 4, 6]
+```
 
 In our study session finder app, we can use some placeholder data to make a placeholder array of results.
-`// Placeholder data
+```
+// Placeholder data
 const GROUPS = [
   {
     id: 1,
@@ -68,20 +73,27 @@ const GROUPS = [
     style: "Project work",
     topics: "Memory Management",
   },
-];`
+];
+```
 
 You can pass in an argument to a SessionResult component, so you can display the results based on what groups you have.
-`{groups.map((group) => (
+```
+{groups.map((group) => (
 <SessionResult
 group={group}
 />
-))}`
+))}
+```
 
 We can then make a useState() using the placeholder data to update the "state" of a group, so the results are updated and displayed in a certain way instantly. You can modify or retrieve data from the underlying groups array without using useState(), but React will not know to update your display based on that updated array.
-`const [groups, setGroups] = useState(GROUPS);`
+```
+const [groups, setGroups] = useState(GROUPS);
+```
 
 To handle sorting, we can use setGroups.
-`setGroups((groups) =>
+```
+setGroups((groups) =>
   [...groups].sort((a, b) => b.compatibility - a.compatibility)
-);`
+);
+```
 This will sort the groups by compatibility score.
