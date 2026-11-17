@@ -11,3 +11,15 @@ Mahad:
 Brian:
 
 [Diagrams.PDF](https://github.com/user-attachments/files/34811713/design.diagram_261113_102908.PDF)
+
+Hajar:
+
+[01_Conceptual_Class_Diagram.drawio](https://github.com/user-attachments/files/34985632/01_Conceptual_Class_Diagram.drawio)
+
+[02_Detailed_Design_Diagram.drawio](https://github.com/user-attachments/files/34985663/02_Detailed_Design_Diagram.drawio)
+
+[03_Sequence_Find_Matches.drawio](https://github.com/user-attachments/files/34985668/03_Sequence_Find_Matches.drawio)
+
+[04_Sequence_Join_Group.drawio](https://github.com/user-attachments/files/34985672/04_Sequence_Join_Group.drawio)
+
+
