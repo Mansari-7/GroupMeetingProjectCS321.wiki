@@ -19,8 +19,8 @@ function Room() {
 ```
 
 When the user presses the join button, the button text changes from "Join Room" to "Joined", indicating the user has joined.
-Note that if we want to toggle back and forth every time the user presses the button, we will need slightly different code as shown below.
 
+Note that if we want to toggle back and forth every time the user presses the button, we will need slightly different code as shown below.
 ```
 import { useState } from "react";
 
@@ -29,7 +29,7 @@ function Room() {
 
   return (
     <div>
-      <button onClick={() => setJoined((prev) => (!prev)}>
+      <button onClick={() => setJoined((prev) => (!prev))}>
         {joined ? "Joined" : "Join Room"}
       </button>
     </div>
