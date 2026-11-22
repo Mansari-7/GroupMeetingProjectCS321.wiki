@@ -34,3 +34,18 @@ Ryan's storyboard especially highlights the importance of helping students compa
 The storyboards represent the intended user experience, while our implementation focused on building the main frontend components and preparing the backend and database structure. Automatic matching, compatibility scoring, and group joining were additional features that required further integration.
 
 Overall, the storyboards helped our team connect the students' needs with our design decisions and development priorities.
+
+## Deliverable 05 — AI Assistant Storyboards
+
+### AI-Assisted Study Session Search (Hajar Bouaicha)
+
+**User Story:** As a student, I want to ask the AI assistant to find study sessions based on my course and preferred meeting time so that I can discover relevant study groups without manually checking every result.
+
+**Example Question:** "Can you find CS 321 study sessions that meet in the afternoon?"
+
+**Storyboard:** Finding a Study Session with the AI Assistant
+
+This proposed five-scene storyboard compares the student's experience searching manually with the proposed AI-assisted experience. The student asks a natural-language question, receives study-session suggestions based on available database records, and can choose a suitable session.
+
+**Status:** Proposed design for Deliverable 05; subject to team review and confirmation of the AI feature's scope.
+[Hajar_AI_Assistant_Storyboard_Final.pdf](https://github.com/user-attachments/files/35244989/Hajar_AI_Assistant_Storyboard_Final.pdf)
