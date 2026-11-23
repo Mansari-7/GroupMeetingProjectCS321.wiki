@@ -49,3 +49,15 @@ This proposed five-scene storyboard compares the student's experience searching 
 
 **Status:** Proposed design for Deliverable 05; subject to team review and confirmation of the AI feature's scope.
 [Hajar_AI_Assistant_Storyboard_Final.pdf](https://github.com/user-attachments/files/35244989/Hajar_AI_Assistant_Storyboard_Final.pdf)
+
+
+### AI assisting with learning user how to use the system (Mahad Ansari)
+
+**User Story:** A student who is new to using our product is having a hard time using our product because they have no idea how to use it. Our AI chatbot should be able to help out this student by properly outlining to the user what are the main components of our website and how to properly utilize it. 
+
+**Example Question:** "How do I use the study group finder?"
+
+**Storyboard:** AI assisting with learning user how to use the system.
+
+
+
