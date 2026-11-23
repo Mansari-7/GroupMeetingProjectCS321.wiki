@@ -59,5 +59,4 @@ This proposed five-scene storyboard compares the student's experience searching 
 
 **Storyboard:** AI assisting with learning user how to use the system.
 
-
-
+[Mahad's Storyboard - AI CHATBOT.pdf](https://github.com/user-attachments/files/35287928/Mahad.s.Storyboard.-.AI.CHATBOT.pdf)
