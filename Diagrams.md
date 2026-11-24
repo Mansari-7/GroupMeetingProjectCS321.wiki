@@ -11,6 +11,7 @@ Mahad:
 Brian:
 
 [Diagrams.PDF](https://github.com/user-attachments/files/34811713/design.diagram_261113_102908.PDF)
+
 [UpdatedDiagram.PDF](https://github.com/user-attachments/files/35373944/architecture_261120_165009.PDF)
 
 Hajar:
