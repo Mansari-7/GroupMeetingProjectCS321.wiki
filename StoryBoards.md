@@ -65,5 +65,7 @@ This proposed five-scene storyboard compares the student's experience searching 
 ### AI Assisted Chatbot
 **User Story:** A student who is having trouble finding a group at a specific time or cannot manually navigate the website. Our chatbot will make things much easier by finding the right group for them at the perfect time with the right people.
 **Example Question:** "Can you find a CS 310 group at 1 PM today?"
-**Storyboard:** Finding a group at 1PM today
-[AI Study Search.pdf](https://github.com/user-attachments/files/35363507/AI.Study.Search.pdf)
+
+**Storyboard:** Finding a group at 1 PM today
+
+[Sulabhs Storyboard- AI Study Search.pdf](https://github.com/user-attachments/files/35363507/AI.Study.Search.pdf)
