@@ -38,3 +38,15 @@ The external frameworks and libraries used in our project were developed and mai
 Our team's application-specific components and design documents are maintained in our GitHub repository:
 https://github.com/Mansari-7/GroupMeetingProjectCS321
 The frameworks and libraries listed above were used as part of our development process. Any additional code reused from tutorials, online examples, or other projects should be attributed to its original author and source.
+## Endgame – Deliverable 05
+### Software Reuse for the AI Assistant
+The proposed AI assistant builds on the existing Study Session Finder application rather than replacing its current functionality.
+- **React and Next.js:** Existing frontend components and server-side functionality can support the AI assistant interface and API communication.
+- **SQLite and better-sqlite3:** Existing database access functionality can be reused to retrieve study session information for AI responses.
+- **Existing application components:** The proposed design reuses the current session display and joining workflow to allow students to view and join suggested study sessions.
+- **Patriot AI API (proposed):** Provides natural-language response generation without requiring the team to develop its own AI model.
+### Benefits of Reuse
+Reusing existing components and database operations is expected to reduce development time, avoid unnecessary duplication, and maintain consistency with the existing application.
+### Attribution
+The original framework and library sources are documented above. No additional third-party code reuse has been confirmed for the proposed AI feature. Any reused code, tutorials, or external examples identified during implementation will be attributed to their original authors and sources.
+**Status:** Final software reuse details will be verified after AI implementation.
