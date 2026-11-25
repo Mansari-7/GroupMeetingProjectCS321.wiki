@@ -13,7 +13,7 @@ React helped us organize the frontend and divide development responsibilities be
 During the earlier stages of development, our React frontend used Vite as its development and build tool.
 Vite provided a local development environment that allowed us to run the frontend and see changes while developing components.
 Using Vite helped simplify the initial frontend setup.
-### Next.js
+### Next.js (v1.0+)
 During the later stages of development, our team began working with Next.js to support frontend and backend development.
 Next.js provides a framework for organizing application pages and server-side functionality. Our team worked on using it to connect the frontend with backend functionality and database operations.
 This allowed us to build on an existing application framework rather than creating the entire project structure ourselves.
