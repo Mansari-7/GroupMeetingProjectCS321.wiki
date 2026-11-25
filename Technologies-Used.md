@@ -9,7 +9,7 @@ JavaScript was useful because it supported the interactive parts of our applicat
 We used React.js to build the frontend of our application. React allows developers to divide a user interface into smaller components that can be developed and updated separately.
 Our team developed components such as PreferencesBar, which collects student preferences, and ResultsDisplay, which displays study group information.
 React helped us organize the frontend and divide development responsibilities between team members.
-### Vite
+### Vite (v0.0 only)
 During the earlier stages of development, our React frontend used Vite as its development and build tool.
 Vite provided a local development environment that allowed us to run the frontend and see changes while developing components.
 Using Vite helped simplify the initial frontend setup.
