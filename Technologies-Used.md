@@ -45,3 +45,13 @@ For the backend, our team worked toward separating the user interface from datab
 Overall, these technologies helped our team develop the Study Session Finder application in stages.
 JavaScript, React, HTML, CSS, and Vite supported the initial frontend development. Next.js, SQLite, and better-sqlite3 supported the backend and database work. GitHub helped us collaborate, while diagrams.net supported system design.
 Together, these tools provided a foundation for developing the application's study group search, matching, and joining features.
+## Endgame – Deliverable 05
+### Technologies and Tools Supporting the AI Assistant
+- **Patriot AI API (proposed):** Generates natural-language responses using relevant study session information provided by the application.
+- **Next.js:** Supports the proposed server-side AI integration while keeping API credentials separate from the client interface.
+- **React.js:** Supports the proposed AI helper interface, question input, loading state, and response display.
+- **SQLite and better-sqlite3:** Provide access to stored study session records that can be used as context for AI responses.
+- **Git and GitHub:** Support version control, issue tracking, peer review, and project documentation. Issue #54 and Pull Request #55 document the proposed AI feature and design contributions.
+- **diagrams.net (draw.io):** Used to create four additional UML diagrams documenting the proposed AI assistant structure and interactions.
+- **Layered Architecture:** Separates the client interface, server-side application logic, and database responsibilities to improve maintainability and security.
+**Status:** Patriot AI integration and the final implementation details are pending confirmation.
