@@ -9,3 +9,16 @@ Our team began working with Next.js to support frontend and backend integration 
 We updated the PreferencesBar component to capture the user's selected preferences using React state and added an Apply button for submitting those selections.
 We also created four UML diagrams: a conceptual class diagram, a detailed design diagram, and two sequence diagrams showing how students find and join study groups. These diagrams helped us plan how the user interface, application logic, and database should work together.
 These changes reflected our decision to organize the application into separate frontend, backend, and database responsibilities, making the overall design easier to understand and maintain.
+## Endgame – Deliverable 05
+### Changes to Requirements
+The proposed Patriot AI assistant extends the existing preference-based study session search. Students will be able to ask natural-language questions and receive responses based on available study session information. The existing search and join functionality will remain available.
+### Changes to Architecture and Design
+The proposed design introduces an AI helper interface and server-side communication with the Patriot AI API. Existing SQLite session records will provide context for AI responses, while API credentials will remain on the server.
+### When the Changes Were Identified
+The changes were identified during Endgame sprint planning in November 2026 to address the AI enhancement requirement for Deliverable 05.
+### How We Accommodated the Changes
+- Created an AI-assisted search user story and five-scene storyboard under Issue #54.
+- Created four additional UML design diagrams for the proposed AI assistant.
+- Submitted the diagrams for peer review through Pull Request #55 on November 25, 2026.
+- Updated the StoryBoards, Diagrams, and Contributions and Design Decisions pages in the GitHub Wiki.
+**Status:** Design documentation has been updated. Final AI scope, supported questions, peer approval, and implementation alignment are pending confirmation.
