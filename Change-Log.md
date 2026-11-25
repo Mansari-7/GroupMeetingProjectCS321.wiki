@@ -1,14 +1,14 @@
 ## v2.0 (Deliverable 05)
 
 ## v1.0 (Deliverable 04)
-Next.js application as a full-stack application.
-Builds on top of React.js with added backend capabilities.
-SQLite as the database. Database now stores the sessions instead.
+* Next.js application as a full-stack application.
+* Builds on top of React.js with added backend capabilities.
+* SQLite as the database. Database now stores the sessions instead.
 
 ## v0.0 (Initial Sprint - Deliverable 03)
-A simple React.js application with only frontend capabilities.
-No compatibility calculation or sorting of sessions.
-No database functionality. Javascript array to store sessions instead of database.
+* A simple React.js application with only frontend capabilities.
+* No compatibility calculation or sorting of sessions.
+* No database functionality. Javascript array to store sessions instead of database.
 
 ## High-level description of changes to the Project
 At the beginning of our Study Session Finder project, we mainly focused on building the user interface. We created components to display available study groups and allow students to select preferences such as group capacity, location, course, and meeting time.
