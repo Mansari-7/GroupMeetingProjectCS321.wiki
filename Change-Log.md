@@ -3,6 +3,7 @@
 ## v1.0 (Deliverable 04)
 * Next.js application as a full-stack application.
 * Builds on top of React.js with added backend capabilities.
+* Sorts the sessions based on compatibility from preferences.
 * SQLite as the database. Database now stores the sessions instead.
 
 ## v0.0 (Initial Sprint - Deliverable 03)
