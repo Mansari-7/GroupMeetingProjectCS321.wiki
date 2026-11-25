@@ -24,3 +24,15 @@ Our team divided responsibilities across the user interface, database, search fu
 Mahad and Brian were responsible for database search functionality. Ryan was responsible for connecting frontend interactions with server actions and database operations. Sulabh was responsible for JoinGroup functionality and related SQL operations. Hajar handled the frontend portion of SubmitPreferences and contributed to the project documentation.
 We used GitHub issues, branches, and pull requests to organize our work and review contributions. This allowed us to develop separate parts of the application while following a shared design.
 Our main design goal was to keep the user interface, application logic, and database responsibilities separate. The UML diagrams documented these relationships and the interactions needed for students to submit preferences, find compatible study groups, and join study sessions.
+## Endgame – Deliverable 05
+
+### Hajar Bouaicha – Additional Contributions
+
+- Created the AI-assisted study session search user story and five-scene storyboard (Issue #54).
+- Created four additional UML diagrams for the proposed Patriot AI assistant: conceptual class diagram, detailed design class diagram, sequence diagram for asking the AI assistant, and sequence diagram for viewing and joining a suggested session.
+- Uploaded all four diagrams to the repository and submitted [Pull Request #55](https://github.com/Mansari-7/GroupMeetingProjectCS321/pull/55) for team review.
+- Updated the StoryBoards and Diagrams pages in the GitHub Wiki.
+- Proposed using existing SQLite session records to provide context for Patriot AI responses while keeping API credentials on the server.
+### AI Assistant Design Decisions
+The proposed AI assistant complements the existing preference-based search functionality. Students can ask questions in natural language and receive responses based on available study session records. If no matching sessions exist, the assistant should communicate this rather than invent results. Joining a study session remains part of the existing application workflow.
+**Status:** Design documentation completed and submitted for peer review. Final AI scope, supported questions, and implementation alignment are pending confirmation.
