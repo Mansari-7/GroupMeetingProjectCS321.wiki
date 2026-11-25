@@ -25,3 +25,15 @@ Hajar:
 [04_Sequence_Join_Group.drawio](https://github.com/user-attachments/files/34985672/04_Sequence_Join_Group.drawio)
 
 
+## Hajar: Deliverable 05 AI Assistant Design Diagrams
+
+- [Conceptual Class Diagram](https://github.com/Mansari-7/GroupMeetingProjectCS321/blob/hajar-ai-design-diagrams/05_Conceptual_Class_Diagram.drawio)
+- [Detailed Design Class Diagram](https://github.com/Mansari-7/GroupMeetingProjectCS321/blob/hajar-ai-design-diagrams/06_AI_Detailed_Design_Diagram.drawio)
+- [Sequence Diagram: Ask AI Assistant](https://github.com/Mansari-7/GroupMeetingProjectCS321/blob/hajar-ai-design-diagrams/07_AI_Sequence_Ask_Assistant.drawio)
+- [Sequence Diagram: View and Join Suggested Session](https://github.com/Mansari-7/GroupMeetingProjectCS321/blob/hajar-ai-design-diagrams/08_AI_Sequence_View_Join_Session.drawio)
+
+**Related Issue:** [#54](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/54)
+
+**Pull Request:** [#55](https://github.com/Mansari-7/GroupMeetingProjectCS321/pull/55)
+
+**Status:** Proposed design diagrams completed and submitted for team review. Final design will be aligned with the approved AI feature and implementation.
