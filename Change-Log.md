@@ -10,7 +10,7 @@
 * No compatibility calculation or sorting of sessions.
 * No database functionality. Javascript array to store sessions instead of database.
 
-## High-level description of changes to the Project
+## Detailed description of overall changes to the Project
 At the beginning of our Study Session Finder project, we mainly focused on building the user interface. We created components to display available study groups and allow students to select preferences such as group capacity, location, course, and meeting time.
 During the final sprint, we expanded our focus to connecting the frontend with the backend and adding database functionality. This was necessary because our earlier version displayed predefined study groups rather than finding groups based on the student's preferences.
 ## When the Changes Were Identified
