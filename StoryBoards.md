@@ -69,3 +69,17 @@ This proposed five-scene storyboard compares the student's experience searching 
 **Storyboard:** Finding a group at 1 PM today
 
 [Sulabhs Storyboard- AI Study Search.pdf](https://github.com/user-attachments/files/35363507/AI.Study.Search.pdf)
+
+### AI assisting with finding a meeting time (Ryan)
+
+**User Story:** As a student in a study group, Ryan wants to ask the AI assistant to find a time when all his group members are available so that he can schedule a session without going back and forth in the group chat.
+
+**Example Question:** "When can everyone in my group meet this week?"
+
+**Storyboard:** Scheduling a group session with the AI assistant
+
+This five scene storyboard compares the student's experience coordinating a session manually with the proposed AI assisted experience. The student asks a natural language question, receives meeting time suggestions based on the availability members have entered in the app, and can confirm a session in one step.
+
+<img width="1000" height="700" alt="Storyboard-1" src="https://github.com/user-attachments/assets/052b707d-45a6-486a-926e-e0fd1c882a62" />
+<img width="1000" height="700" alt="Storyboard-2" src="https://github.com/user-attachments/assets/1a88843a-ac16-4474-bd65-a1d0a4d86442" />
+
