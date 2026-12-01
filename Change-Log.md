@@ -1,4 +1,7 @@
 ## v2.0 (Deliverable 05)
+* askAI(question) as a server action that calls an API on the server
+* PatriotAI as the API used
+* askAI(question) is called from client when the user clicks on an AI icon and an answer is returned back to client
 
 ## v1.0 (Deliverable 04)
 * Next.js application as a full-stack application.
