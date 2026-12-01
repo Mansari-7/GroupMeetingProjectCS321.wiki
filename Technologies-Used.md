@@ -25,8 +25,8 @@ The database was selected to support information such as study groups, meeting d
 We used the better-sqlite3 library in the Next.js backend setup to support communication with the SQLite database.
 This library allows JavaScript code to open a SQLite database and execute SQL statements.
 Using better-sqlite3 helped simplify database access during backend development.
-### HTML and CSS
-HTML and CSS were used as part of our frontend development. HTML provides the structure of the user interface, while CSS controls its appearance and layout.
+### HTML/CSS, Tailwind CSS
+HTML and CSS were used as part of our frontend development. HTML provides the structure of the user interface, while CSS controls its appearance and layout. Tailwind CSS is an extra coding abstraction on CSS that enables you to use predefined utility classes.
 Together with React, these technologies helped us create the preference selection interface and study group results display.
 ### Git and GitHub
 Our team used Git and GitHub for version control and collaboration.
