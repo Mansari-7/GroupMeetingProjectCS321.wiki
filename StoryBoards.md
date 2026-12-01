@@ -91,6 +91,6 @@ This five scene storyboard compares the student's experience coordinating a sess
 
 **User Story 3:** As a student who doesn't know when sessions meet, I want AI assistance suggesting a meeting time, so that sessions that fit my schedule get higher scores and move up the list.
 
-<img width="1667" height="2356" alt="Assistance storyboard-1" src="https://github.com/user-attachments/assets/92b53e1d-b089-4e5a-8d1f-076788ed7d28" />
+<img w-full alt="Assistance storyboard-1" src="https://github.com/user-attachments/assets/92b53e1d-b089-4e5a-8d1f-076788ed7d28" />
 
 [Assistance storyboard.pdf](https://github.com/user-attachments/files/35684453/Assistance.storyboard.pdf)
