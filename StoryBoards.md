@@ -83,3 +83,10 @@ This five scene storyboard compares the student's experience coordinating a sess
 <img width="1000" height="700" alt="Storyboard-1" src="https://github.com/user-attachments/assets/052b707d-45a6-486a-926e-e0fd1c882a62" />
 <img width="1000" height="700" alt="Storyboard-2" src="https://github.com/user-attachments/assets/1a88843a-ac16-4474-bd65-a1d0a4d86442" />
 
+### AI assisted UI (Brian)
+
+**User Story 1:** As a student who sees several ranked sessions, I want AI assistance comparing them, so that I can decide which one to join first without weighing the details myself.
+**User Story 2:** As a student looking at a session with a low match score, I want AI assistance explaining what doesn't match my preferences, so that I can decide whether the session is still worth joining or whether to change a preference.
+**User Story 3:** As a student who doesn't know when sessions meet, I want AI assistance suggesting a meeting time, so that sessions that fit my schedule get higher scores and move up the list.
+
+[Assistance storyboard.pdf](https://github.com/user-attachments/files/35684453/Assistance.storyboard.pdf)
