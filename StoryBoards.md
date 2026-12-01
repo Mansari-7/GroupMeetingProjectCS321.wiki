@@ -91,6 +91,9 @@ This five scene storyboard compares the student's experience coordinating a sess
 
 **User Story 3:** As a student who doesn't know how to improve the matching based on meeting time, I want AI assistance suggesting a meeting time, so that sessions that fit my schedule get higher scores and move up the list.
 
-<img w-full alt="Assistance storyboard-1" src="https://github.com/user-attachments/assets/92b53e1d-b089-4e5a-8d1f-076788ed7d28" />
+**User Story 4:** As a student unfamiliar with a session's topics, I want AI explanations of them, so I can judge whether I'm ready to join.
 
-[Assistance storyboard.pdf](https://github.com/user-attachments/files/35684453/Assistance.storyboard.pdf)
+<img w-full alt="Assistance storyboard-1" src="https://github.com/user-attachments/assets/92b53e1d-b089-4e5a-8d1f-076788ed7d28" />
+<img w-full alt="Assistance storyboard-2" src="https://github.com/user-attachments/assets/73827fa9-6a0e-4a30-b63b-256f08e8c4d4" />
+
+[Assistance storyboard_261201_085016.pdf](https://github.com/user-attachments/files/35685923/Assistance.storyboard_261201_085016.pdf)
