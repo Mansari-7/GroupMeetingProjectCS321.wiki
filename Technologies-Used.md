@@ -47,7 +47,8 @@ JavaScript, React, HTML, CSS, and Vite supported the initial frontend developmen
 Together, these tools provided a foundation for developing the application's study group search, matching, and joining features.
 ## Endgame – Deliverable 05
 ### Technologies and Tools Supporting the AI Assistant
-- **Patriot AI API (proposed):** Generates natural-language responses using relevant study session information provided by the application.
+- **Patriot AI API (proposed):** Generates natural-language responses using relevant study session information provided by the application. Did not ultimately be used because it does not give out API keys
+- **Ollama:** This service allows us to locally host and AI model that can respond based on information given to it. This basically powered the AI bot for this last feature. 
 - **Next.js:** Supports the proposed server-side AI integration while keeping API credentials separate from the client interface.
 - **React.js:** Supports the proposed AI helper interface, question input, loading state, and response display.
 - **SQLite and better-sqlite3:** Provide access to stored study session records that can be used as context for AI responses.
