@@ -1,15 +1,19 @@
-## v2.0 (Deliverable 05)
+## Version History
+
+The version history can be viewed in the Releases tab of the Github at https://github.com/Mansari-7/GroupMeetingProjectCS321/releases.
+
+### v2.0 (Deliverable 05)
 * askAI(question) as a server action that calls an API on the server
 * PatriotAI as the API used
 * askAI(question) is called from client when the user clicks on an AI icon and an answer is returned back to client
 
-## v1.0 (Deliverable 04)
+### v1.0 (Deliverable 04)
 * Next.js application as a full-stack application.
 * Builds on top of React.js with added backend capabilities.
 * Sorts the sessions based on compatibility from preferences.
 * SQLite as the database. Database now stores the sessions instead.
 
-## v0.0 (Initial Sprint - Deliverable 03)
+### v0.0 (Initial Sprint - Deliverable 03)
 * A simple React.js application with only frontend capabilities.
 * No compatibility calculation or sorting of sessions.
 * No database functionality. Javascript array to store sessions instead of database.
