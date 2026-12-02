@@ -26,9 +26,9 @@ We also created four UML diagrams: a conceptual class diagram, a detailed design
 These changes reflected our decision to organize the application into separate frontend, backend, and database responsibilities, making the overall design easier to understand and maintain.
 ## Endgame – Deliverable 05
 ### Changes to Requirements
-The proposed Patriot AI assistant extends the existing preference-based study session search. Students will be able to ask natural-language questions and receive responses based on available study session information. The existing search and join functionality will remain available.
+The proposed Patriot AI assistant extends the existing preference-based study session search. Students will be able to ask natural-language questions and receive responses based on available study session information. The existing search and join functionality will remain available. Because patriot AI does not allow for API keys to be removed I went with a service called Ollama. Ollama is a free service that can run open AI models locally. so we had went with the qwen3.5:4b model because of how light weight and easy it is to deploy.
 ### Changes to Architecture and Design
-The proposed design introduces an AI helper interface and server-side communication with the Patriot AI API. Existing SQLite session records will provide context for AI responses, while API credentials will remain on the server.
+The proposed design introduces an AI helper interface and server-side communication with the locally hosted AI model. Existing SQLite session records will provide context for AI responses, while API credentials will remain on the server.
 ### When the Changes Were Identified
 The changes were identified during Endgame sprint planning in November 2026 to address the AI enhancement requirement for Deliverable 05.
 ### How We Accommodated the Changes
