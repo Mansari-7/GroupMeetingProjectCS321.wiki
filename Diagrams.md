@@ -1,3 +1,5 @@
+<img w-full alt="architecture_261120_165009" src="https://github.com/user-attachments/assets/388986d2-1c6a-4c2e-9541-9ff23c6ec1e1" />
+
 Mahad: 
 
 [Conceptual class diagram.pdf](https://github.com/user-attachments/files/34811505/Conceptual.class.diagram.pdf)
