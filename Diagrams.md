@@ -1,4 +1,4 @@
-### Consolidated Diagram:
+## Consolidated Diagram (v1.0 - Deliverable 04)
 <img w-full alt="architecture_261120_165009" src="https://github.com/user-attachments/assets/388986d2-1c6a-4c2e-9541-9ff23c6ec1e1" />
 
 Mahad: 
@@ -28,7 +28,7 @@ Hajar:
 [04_Sequence_Join_Group.drawio](https://github.com/user-attachments/files/34985672/04_Sequence_Join_Group.drawio)
 
 
-### Hajar: Deliverable 05 AI Assistant Design Diagrams
+## Hajar: Deliverable 05 AI Assistant Design Diagrams
 
 - [Conceptual Class Diagram](https://github.com/Mansari-7/GroupMeetingProjectCS321/blob/hajar-ai-design-diagrams/05_Conceptual_Class_Diagram.drawio)
 - [Detailed Design Class Diagram](https://github.com/Mansari-7/GroupMeetingProjectCS321/blob/hajar-ai-design-diagrams/06_AI_Detailed_Design_Diagram.drawio)
