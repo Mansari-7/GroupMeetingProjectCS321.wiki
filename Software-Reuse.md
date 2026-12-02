@@ -44,7 +44,8 @@ The proposed AI assistant builds on the existing Study Session Finder applicatio
 - **React and Next.js:** Existing frontend components and server-side functionality can support the AI assistant interface and API communication.
 - **SQLite and better-sqlite3:** Existing database access functionality can be reused to retrieve study session information for AI responses.
 - **Existing application components:** The proposed design reuses the current session display and joining workflow to allow students to view and join suggested study sessions.
-- **Patriot AI API (proposed):** Provides natural-language response generation without requiring the team to develop its own AI model.
+- **Patriot AI API (proposed):** Provides natural language response generation without requiring the team to develop its own AI model. But was not used because the services did not allow for API key generation 
+- **Ollama hosting services:** Provides us a means to locally host an AI model, which can be connected to our backend to be able to provide natural language response generation.  
 ### Benefits of Reuse
 Reusing existing components and database operations is expected to reduce development time, avoid unnecessary duplication, and maintain consistency with the existing application.
 ### Attribution
