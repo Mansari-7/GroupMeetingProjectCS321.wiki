@@ -1,4 +1,4 @@
-# Dependencies among Features
+# v0.0
 ## Overview
 The features of our Study Session Finder project are connected because students need to select their preferences, find compatible study groups, and join a group. Each feature uses information from another part of the application.
 ## Student Preferences and Matchmaking
