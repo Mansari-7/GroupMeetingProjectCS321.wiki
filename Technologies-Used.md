@@ -17,11 +17,11 @@ Using Vite helped simplify the initial frontend setup.
 During the later stages of development, our team began working with Next.js to support frontend and backend development.
 Next.js provides a framework for organizing application pages and server-side functionality. Our team worked on using it to connect the frontend with backend functionality and database operations.
 This allowed us to build on an existing application framework rather than creating the entire project structure ourselves.
-### SQLite
+### SQLite, better-sqlite3 (v1.0+)
 Our team selected SQLite as the database system for storing study group information.
 SQLite is a lightweight relational database that stores structured information using SQL. It was suitable for our project because it does not require a separate database server.
 The database was selected to support information such as study groups, meeting details, group capacity, and membership.
-### better-sqlite3
+
 We used the better-sqlite3 library in the Next.js backend setup to support communication with the SQLite database.
 This library allows JavaScript code to open a SQLite database and execute SQL statements.
 Using better-sqlite3 helped simplify database access during backend development.
