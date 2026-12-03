@@ -28,11 +28,20 @@ Our main design goal was to keep the user interface, application logic, and data
 
 ### Hajar Bouaicha – Additional Contributions
 
-- Created the AI-assisted study session search user story and five-scene storyboard (Issue #54).
-- Created four additional UML diagrams for the proposed AI assistant: conceptual class diagram, detailed design class diagram, sequence diagram for asking the AI assistant, and sequence diagram for viewing and joining a suggested session.
+- Created the AI-assisted study session search user story and five-scene storyboard ([Issue #54](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/54)).
+- Created four additional UML diagrams for the AI assistant: conceptual class diagram, detailed design class diagram, sequence diagram for asking the AI assistant, and sequence diagram for viewing and joining a suggested session.
 - Uploaded all four diagrams to the repository and submitted [Pull Request #55](https://github.com/Mansari-7/GroupMeetingProjectCS321/pull/55) for team review.
 - Updated the StoryBoards and Diagrams pages in the GitHub Wiki.
-- Proposed using existing SQLite session records to provide context for Patriot AI responses while keeping API credentials on the server.
+- Initially proposed using existing SQLite session records to provide context for Patriot AI responses while keeping API credentials on the server.
+- Implemented the AI question form component for [Issue #67](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/67), including the question input, Send button, and AI response display, submitted through [Pull Request #71](https://github.com/Mansari-7/GroupMeetingProjectCS321/pull/71).
+- Restored blank input prevention, loading feedback, error handling, and prevention of repeated submissions in the integrated Next.js question form through [Pull Request #73](https://github.com/Mansari-7/GroupMeetingProjectCS321/pull/73), while preserving the existing AI connection and styling.
+- Expanded the available course options in PreferencesBar through [Pull Request #52](https://github.com/Mansari-7/GroupMeetingProjectCS321/pull/52).
+- Updated project documentation to reflect the Endgame design and implementation contributions.
+
+**Implementation file:** [QuestionForm.jsx](https://github.com/Mansari-7/GroupMeetingProjectCS321/blob/hajar-question-form-fixes/src/components/QuestionForm.jsx)
+
+**Status:** AI question form improvements submitted for peer review and runtime testing. UML diagrams submitted for peer review.
+
 
 ### Mahad Ansari – Additional Contributions
 
