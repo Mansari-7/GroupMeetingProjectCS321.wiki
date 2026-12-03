@@ -1,6 +1,10 @@
 ## Consolidated Diagram (v1.0 - Deliverable 04)
 <img w-full alt="architecture_261120_165009" src="https://github.com/user-attachments/assets/388986d2-1c6a-4c2e-9541-9ff23c6ec1e1" />
 
+## Consolidated Diagram (Deliverable 05)
+<img w-full alt="architecture_261203_100830-1" src="https://github.com/user-attachments/assets/9b55b0d4-4e7e-4591-8605-002562eddf99" />
+
+## Diagrams (Deliverable 04)
 Mahad: 
 
 [Conceptual class diagram.pdf](https://github.com/user-attachments/files/34811505/Conceptual.class.diagram.pdf)
