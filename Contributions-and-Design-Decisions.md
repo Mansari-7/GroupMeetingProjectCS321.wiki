@@ -49,6 +49,11 @@ Our main design goal was to keep the user interface, application logic, and data
 - Created four UML diagrams for the AI bot. More specifically based on the bot receiving base instructions and then understanding user questions.
 -  Updating the storyboard and diagrams on the wiki
 
+### Ryan Anderson - Additional Contributions
+
+- User story and storyboard for AI finding best meeting times for groups
+- Added a demo GIF to the README featuring the new AI assistant
+
 ### AI Assistant Design Decisions
 The proposed AI assistant complements the existing preference-based search functionality. Students can ask questions in natural language and receive responses based on available study session records. If no matching sessions exist, the assistant should communicate this rather than invent results. Joining a study session remains part of the existing application workflow.
 **Status:** Design documentation completed and submitted for peer review. Final AI scope, supported questions, and implementation alignment are pending confirmation.
