@@ -62,7 +62,7 @@ The important variables are instructions, and Context: ${JSON.stringify(context)
 
 Instead of utilizing a Javascript array to store the study sessions, we can use a database.
 
-Our project utilizes sql-lite to make sql statements to form the database. This should be automatically installed when you install all the dependencies for the project using npm. In db.js, we can specify our database below.
+Our project utilizes sqlite to make sql statements to form the database. This should be automatically installed when you install all the dependencies for the project using npm. In db.js, we can specify our database below.
 ```
 import Database from "better-sqlite3";
 export const db = new Database("app.db");
