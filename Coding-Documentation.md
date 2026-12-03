@@ -2,7 +2,7 @@
 
 ### Implementing Ollama on the server to define askAI(question, context)
 
-Below is the code used inside assistant.js, which is a server action that lies on the server:
+Below is the code used inside assistant.js, in which askAI() is a server action that lies on the server:
 ```
 //assistant.js
 'use server';
