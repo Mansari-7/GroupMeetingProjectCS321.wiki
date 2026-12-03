@@ -47,12 +47,9 @@ Hajar:
 
 ## Mahad: Deliverable 05 AI Assistant Design Diagrams
 
-[Conceptual class diagram AI assistant.pdf](https://github.com/user-attachments/files/35825123/Conceptual.class.diagram.AI.assistant.pdf)
-
-[detailed diagram AI assistant.pdf](https://github.com/user-attachments/files/35825156/detailed.diagram.AI.assistant.pdf)
-
-[Searching for study groups AI assistant.pdf](https://github.com/user-attachments/files/35825175/Searching.for.study.groups.AI.assistant.pdf)
-
-[how does the website work AI assistant.pdf](https://github.com/user-attachments/files/35825179/how.does.the.website.work.AI.assistant.pdf)
+- [Conceptual class diagram AI assistant.pdf](https://github.com/user-attachments/files/35825123/Conceptual.class.diagram.AI.assistant.pdf)
+- [detailed diagram AI assistant.pdf](https://github.com/user-attachments/files/35825156/detailed.diagram.AI.assistant.pdf)
+- [Searching for study groups AI assistant.pdf](https://github.com/user-attachments/files/35825175/Searching.for.study.groups.AI.assistant.pdf)
+- [how does the website work AI assistant.pdf](https://github.com/user-attachments/files/35825179/how.does.the.website.work.AI.assistant.pdf)
 
 
