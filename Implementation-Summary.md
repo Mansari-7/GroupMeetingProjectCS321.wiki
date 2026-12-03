@@ -43,3 +43,38 @@ To support the design of the application, we created four UML diagrams:
 These diagrams helped the team organize the responsibilities of the frontend, application logic, and database.
 ### Implementation Progress
 The project progressed from an initial frontend prototype toward an application that connects student preferences, study group data, compatibility scoring, and group membership. The updated PreferencesBar provides a way to collect and submit student selections, while the Next.js and SQLite work provides the foundation for the backend functionality.
+## Endgame – Deliverable 05
+### Updated Study Session Finder Implementation
+The application has progressed beyond the initial frontend prototype. The Next.js implementation connects student preferences with database-backed study session results, compatibility scoring, and group membership functionality.
+
+- **PreferencesBar:** Collects student preferences and updates study session results based on the selected criteria.
+- **ResultsDisplay:** Displays study session information, compatibility scores, and available group membership options.
+- **SQLite and better-sqlite3:** Support database storage, retrieval, and membership operations.
+- **Joining and Leaving Study Groups:** Server-side functionality supports joining and leaving study sessions.
+
+### AI Assistant Implementation
+The Endgame feature introduces AI assistance to complement the existing study session search and matching functionality. Although Patriot AI was initially proposed, the team ultimately selected Ollama to run an AI model locally.
+
+The AI implementation includes the following components:
+
+- `Popup.jsx`: Provides the AI assistant pop-up interface.
+- `QuestionForm.jsx`: Provides the question input, Send button, and AI response display.
+- `AskAI.jsx`: Supports contextual AI questions using information provided by the application.
+- `assistant.js`: Handles server-side communication with Ollama and returns generated responses.
+
+### AI Question Form Improvements
+The AI question form was implemented for [[Issue #67](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/67)](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/67) and initially submitted through [[Pull Request #71](https://github.com/Mansari-7/GroupMeetingProjectCS321/pull/71)](https://github.com/Mansari-7/GroupMeetingProjectCS321/pull/71).
+
+Additional improvements were submitted through [[Pull Request #73](https://github.com/Mansari-7/GroupMeetingProjectCS321/pull/73)](https://github.com/Mansari-7/GroupMeetingProjectCS321/pull/73), including:
+
+- Prevention of blank and whitespace-only submissions.
+- Loading feedback while waiting for an AI response.
+- Prevention of repeated submissions while a request is processing.
+- Error handling for unsuccessful requests.
+- Preservation of the existing AI connection and interface styling.
+
+### AI Design Documentation
+Four additional UML diagrams were created to document the AI assistant's conceptual structure, detailed design, question submission process, and proposed interaction with the existing study session joining workflow. These diagrams were submitted through [[Pull Request #55](https://github.com/Mansari-7/GroupMeetingProjectCS321/pull/55)](https://github.com/Mansari-7/GroupMeetingProjectCS321/pull/55).
+
+### Implementation Status
+The AI assistant implementation uses Ollama instead of the originally proposed Patriot AI integration. The additional question form improvements and UML diagrams have been submitted for peer review. Runtime testing of Pull Request #73 and final design-to-implementation alignment remain pending confirmation.
