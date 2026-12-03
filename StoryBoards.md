@@ -1,3 +1,6 @@
+## Consolidated Storyboard (v0.0)
+<img w-full alt="consolidated storyboard_261116_150929-1" src="https://github.com/user-attachments/assets/7bdc946d-6b39-4132-a03b-ef377a22ccb2" />
+
 (Sulabh Pant)
 
 <img width="479" height="280" alt="Screenshot 2026-10-29 034421" src="https://github.com/user-attachments/assets/322a31b2-b79a-4cce-97a8-7a745aebc6ec" />
@@ -36,6 +39,9 @@ The storyboards represent the intended user experience, while our implementation
 Overall, the storyboards helped our team connect the students' needs with our design decisions and development priorities.
 
 ## Deliverable 05 — AI Assistant Storyboards
+
+### Consolidated Storyboard
+<img w-full alt="Assistance storyboard_261203_110854-1" src="https://github.com/user-attachments/assets/7955ca37-f56d-4c79-9e1e-1a077a01add8" />
 
 ### AI-Assisted Study Session Search (Hajar Bouaicha)
 
