@@ -87,6 +87,42 @@ export async function getSessions() {
 }
 ```
 
+### **Sending Client Request to Server**
+
+We can use an event handler that handles a client request in the client component.
+```
+async function handleJoin(session) {
+  const members = await joinSession(session.id, "You");
+  changeMembers(session.id, members);
+}
+```
+```
+function changeMembers(id, members) {
+  setSessions(sessions.map((session) => (session.id === id ? {...session, members: members} : session)))
+}
+```
+However, we also need a parent client component to share a variable (sessions) between two client components. Both client components can update sessions. To do this, we need to use props. For example, if we focus on ResultsDisplay.jsx again:
+```
+export default function ResultsDisplay({ sessions, prefs, onMemberChange }) { //onMemberChange is a "prop" of ResultsDisplay
+```
+```
+async function handleJoin(session) {
+  const members = await joinSession(session.id, "You");
+  onMemberChange(session.id, members);
+}
+```
+In HomeClient.jsx (the parent client component):
+```
+const [sessions, setSessions] = useState(initialSessions);
+//The members in a session are updated and sent back to client
+function changeMembers(id, members) {
+  setSessions(sessions.map((session) => (session.id === id ? {...session, members: members} : session)))
+}
+```
+```
+<ResultsDisplay sessions={sessions} prefs={prefs} onMemberChange={changeMembers}/>
+```
+
 ## v0.0
 
 ### **Event Handling**
