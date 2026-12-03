@@ -103,7 +103,7 @@ function changeMembers(id, members) {
 ```
 However, we also need a parent client component to share a variable (sessions) between two client components. Both client components can update sessions. To do this, we need to use props. For example, if we focus on ResultsDisplay.jsx again:
 ```
-export default function ResultsDisplay({ sessions, prefs, onMemberChange }) { //onMemberChange is a "prop" of ResultsDisplay
+export default function ResultsDisplay({ sessions, onMemberChange }) { //onMemberChange is a "prop" of ResultsDisplay
 ```
 ```
 async function handleJoin(session) {
@@ -120,7 +120,7 @@ function changeMembers(id, members) {
 }
 ```
 ```
-<ResultsDisplay sessions={sessions} prefs={prefs} onMemberChange={changeMembers}/>
+<ResultsDisplay sessions={sessions} onMemberChange={changeMembers}/>
 ```
 
 ## v0.0
