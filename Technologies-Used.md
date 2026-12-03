@@ -47,12 +47,13 @@ JavaScript, React, HTML, CSS, and Vite supported the initial frontend developmen
 Together, these tools provided a foundation for developing the application's study group search, matching, and joining features.
 ## Endgame – Deliverable 05
 ### Technologies and Tools Supporting the AI Assistant
-- **Patriot AI API (proposed):** Generates natural-language responses using relevant study session information provided by the application. Did not ultimately be used because it does not give out API keys
-- **Ollama:** This service allows us to locally host and AI model that can respond based on information given to it. This basically powered the AI bot for this last feature. 
-- **Next.js:** Supports the proposed server-side AI integration while keeping API credentials separate from the client interface.
-- **React.js:** Supports the proposed AI helper interface, question input, loading state, and response display.
-- **SQLite and better-sqlite3:** Provide access to stored study session records that can be used as context for AI responses.
-- **Git and GitHub:** Support version control, issue tracking, peer review, and project documentation. Issue #54 and Pull Request #55 document the proposed AI feature and design contributions.
-- **diagrams.net (draw.io):** Used to create four additional UML diagrams documenting the proposed AI assistant structure and interactions.
-- **Layered Architecture:** Separates the client interface, server-side application logic, and database responsibilities to improve maintainability and security.
-**Status:** Patriot AI integration and the final implementation details are pending confirmation.
+- **Patriot AI API (initial proposal):** Originally considered for generating natural-language responses. The team ultimately selected Ollama instead.
+- **Ollama:** Hosts the AI model locally and generates responses based on information provided by the application.
+- **Next.js:** Supports server-side AI communication through the `askAI(question, context)` server action.
+- **React.js:** Supports the AI question form, Send button, and response display. Additional input validation, loading feedback, and error handling were submitted through [Pull Request #73](https://github.com/Mansari-7/GroupMeetingProjectCS321/pull/73).
+- **SQLite and better-sqlite3:** Provide access to stored study session information that can be used as context for AI responses.
+- **Git and GitHub:** Support version control, issue tracking, peer review, and project documentation.
+- **diagrams.net (draw.io):** Used to create additional UML diagrams documenting the AI assistant's structure and interactions.
+- **Layered Architecture:** Separates the client interface, server-side application logic, AI communication, and database responsibilities to improve maintainability.
+
+**Status:** Ollama has replaced the originally proposed Patriot AI integration. The latest question form improvements and additional UML diagrams have been submitted for peer review. Runtime testing of PR #73 is pending.
