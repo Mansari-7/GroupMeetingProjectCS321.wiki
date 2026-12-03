@@ -89,7 +89,7 @@ export async function getSessions() {
 
 ### **Sending Client Request to Server**
 
-We can use an event handler that handles a client request in the client component.
+We can use an event handler that handles a client request in the client component. The event handler calls a server action on the server.
 ```
 async function handleJoin(session) {
   const members = await joinSession(session.id, "You");
