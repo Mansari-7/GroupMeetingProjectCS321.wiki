@@ -388,7 +388,9 @@ This helped establish a more focused implementation direction before coding.
 - [AI Search User Story – Issue #57](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/57)
 - [AI Search Storyboard – Issue #62](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/62)
 
-**Supporting design documentation screenshot:** Pending insertion.
+**Supporting design documentation screenshot:** 
+
+<img width="795" height="455" alt="image" src="https://github.com/user-attachments/assets/9604814e-3081-468a-9fc6-3e4c19a4f825" />
 
 ### Example 2: Identifying Architecture and Integration Concerns
 
