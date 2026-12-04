@@ -441,3 +441,36 @@ Potential future development opportunities include:
 - Maintaining consistency between design documentation and implementation.
 
 The specific future plans discussed during the final presentation are pending team confirmation.
+
+## 12. Consolidated AI Assistant Storyboard
+
+The team developed AI assistant user stories and storyboards covering application navigation, study session discovery, meeting time recommendations, and contextual assistance.
+
+<img width="800" alt="Consolidated AI Assistant Storyboard" src="https://github.com/user-attachments/assets/7955ca37-f56d-4c79-9e1e-1a077a01add8" />
+
+### Individual Storyboards
+
+- [Hajar – AI-Assisted Study Session Search](https://github.com/user-attachments/files/35244989/Hajar_AI_Assistant_Storyboard_Final.pdf)
+- [Mahad – AI-Assisted Application Navigation](https://github.com/user-attachments/files/35287928/Mahad.s.Storyboard.-.AI.CHATBOT.pdf)
+- [Sulabh – AI Study Search](https://github.com/user-attachments/files/35363507/AI.Study.Search.pdf)
+- [Brian – AI Assistance Interface](https://github.com/user-attachments/files/35685923/Assistance.storyboard_261201_085016.pdf)
+
+### Ryan – AI-Assisted Meeting Time Selection
+
+<img width="800" alt="Ryan AI storyboard part 1" src="https://github.com/user-attachments/assets/052b707d-45a6-486a-926e-e0fd1c882a62" />
+
+<img width="800" alt="Ryan AI storyboard part 2" src="https://github.com/user-attachments/assets/1a88843a-ac16-4474-bd65-a1d0a4d86442" />
+
+These storyboards represent the proposed user experiences. The final implementation scope is described in Section 7.
+
+## 13. Remaining Endgame Verification Checklist
+
+- [ ] Confirm GTA meeting minutes and final agreed requirements (Section 6).
+- [ ] Insert three product screenshots with UX explanations (Section 8).
+- [ ] Complete individual contribution details and shared contribution percentages (Section 4).
+- [ ] Confirm all individual design diagrams and peer approvals (Section 4).
+- [ ] Review and approve PR #55.
+- [ ] Complete supporting documentation screenshots for the two software design examples (Section 9).
+- [ ] Confirm future plans discussed during the presentation (Section 11).
+- [ ] Verify final release functionality and AI responses.
+- [ ] Review the consolidated Endgame page for completeness and consistency.
