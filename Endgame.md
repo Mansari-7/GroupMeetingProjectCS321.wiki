@@ -339,7 +339,8 @@ Students can select preferences such as course, group size, location, and meetin
 
 This reduces the need to manually review unrelated study sessions and helps students narrow their search.
 
-**Product screenshot:** Pending insertion.
+**Product screenshot:** 
+<img width="850" height="427" alt="image" src="https://github.com/user-attachments/assets/330e354a-e23d-47e5-a1e1-17b4e9428d7a" />
 
 ### Improvement 2: Compatibility Scores
 
@@ -347,17 +348,23 @@ Study session results display compatibility scores that help students compare av
 
 This provides a clearer indication of which sessions match their preferences and supports more informed decisions.
 
-**Product screenshot:** Pending insertion.
+**Product screenshot:** 
+<img width="847" height="421" alt="image" src="https://github.com/user-attachments/assets/f35cf3cc-886a-4a1f-aed6-7677df94501c" />
+The Circled elements are the compatibility scoring 
+
 
 ### Improvement 3: AI Assistance and User Feedback
 
 The AI assistant provides an additional way for students to ask questions and understand study session information.
 
-Question form refinements include preventing empty submissions, displaying loading feedback, handling errors, and managing repeated submissions.
+The user can ask question by click on the AI helper button. Based on where the button is it will give a question based on what it is around.
 
 These improvements help make interactions clearer and reduce uncertainty while waiting for a response.
 
-**Product screenshot:** Pending insertion.
+**Product screenshot:** 
+
+<img width="762" height="692" alt="image" src="https://github.com/user-attachments/assets/98902c83-eb9b-45e6-a30e-55b18cf66095" />
+The Circles are the AI helper buttons, and the box around them are the responses given based on where they where.
 
 ### Overall UX Takeaway
 
