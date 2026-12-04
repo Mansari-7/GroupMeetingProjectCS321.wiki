@@ -205,8 +205,6 @@ The existing client, server, and SQLite database layers are retained, allowing A
 **Status:** Proposed design diagrams completed and submitted for peer review. Final alignment with the implemented AI feature and peer approval remain to be confirmed.
 
 #### Mahad Ansari
-
-- [Conceptual Class Diagram – AI Assistant](https://github.com/user-attachments/files/35825123/Conceptual.class.diagram.AI.assistant.pdf)
 - [Detailed Design Diagram – AI Assistant](https://github.com/user-attachments/files/35825156/detailed.diagram.AI.assistant.pdf)
 - [Searching for Study Groups – AI Assistant](https://github.com/user-attachments/files/35825175/Searching.for.study.groups.AI.assistant.pdf)
 - [How the Website Works – AI Assistant](https://github.com/user-attachments/files/35825179/how.does.the.website.work.AI.assistant.pdf)
@@ -276,8 +274,6 @@ Mahad planned to seek further clarification from the professor.
 ### Agreement Status
 
 This section is a retrospective summary based on the November 20 meeting invitation and the November 21 and 22 written meeting summaries and Otter meeting records.
-
-Additional GTA or professor clarification, confirmed attendance, and final agreed requirements are pending team confirmation.
 
 ## 7. Final Implementation and Product Demo
 
