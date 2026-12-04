@@ -49,14 +49,14 @@ The contextual assistance functionality can provide information such as user pre
 
 - November 20: Scheduled GTA project meeting.
 - November 21: Initial AI feature planning and discussion of technical requirements.
-- November 22: Further clarification of the proposed AI interaction and design process.
+- November 22: Further discussion of the proposed AI interaction and design process.
 - November 25: AI design diagrams submitted for review.
 - December 2–3: AI interface implementation and question form refinements.
 - December 3: Final presentation and v2.0 release.
 
 ### How the Team Accommodated Changes
 
-The team developed user stories, storyboards, and UML diagrams before implementing the AI feature.
+The team developed user stories, storyboards, and UML diagrams to guide the implementation of the AI feature.
 
 GitHub issues and pull requests were used to distribute work, track progress, and integrate changes.
 
@@ -97,7 +97,7 @@ The team distributed Endgame responsibilities through GitHub issues, user storie
 - Coordinated Endgame planning and task assignments.
 - Communicated with the GTA regarding the AI feature requirements.
 - Developed an AI assistant user story and storyboard focused on application navigation.
-- Developed AI design diagrams related to assistant instructions and understanding user questions.
+- Developed four AI design diagrams related to assistant instructions and understanding user questions.
 - Assigned responsibility for connecting the application to the AI service.
 - Updated project documentation and coordinated the final presentation.
 
@@ -135,7 +135,7 @@ The team distributed Endgame responsibilities through GitHub issues, user storie
 - Submitted the four diagrams through PR #55.
 - Updated the Wiki with AI storyboards and design documentation.
 - Implemented the AI question form under Issue #67 and PR #71.
-- Improved input validation, loading feedback, error handling, and repeated submission behavior through PR #73, merged on December 3.
+- Improved input validation, loading feedback, error handling, and repeated submission behavior through PR #73, merged into `nextjs_testing` on December 3.
 - Expanded the available course options through PR #52.
 - Contributed to Endgame documentation and the UX improvements portion of the final presentation.
 
@@ -149,14 +149,69 @@ The team distributed Endgame responsibilities through GitHub issues, user storie
 | AI integration | Ryan Anderson | [Issue #69](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/69) |
 | AI connection | Mahad Ansari | [Issue #70](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/70) |
 
-### Design Documentation
+### User Stories and Storyboard Assignments
+
+| Team Member | Documentation | References |
+| --- | --- | --- |
+| Mahad Ansari | AI-assisted application navigation | [Issue #56](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/56), [Issue #61](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/61) |
+| Hajar Bouaicha | AI-assisted study session search | [Issue #57](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/57), [Issue #62](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/62) |
+| Ryan Anderson | AI-assisted meeting time selection | [Issue #58](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/58), [Issue #63](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/63) |
+| Sulabh Pant | AI chatbot user story and storyboard | [Issue #59](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/59), [Issue #60](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/60) |
+| Brian Le | AI assistance interface user story and storyboard | [Issue #64](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/64) |
+
+### Design Documentation and Source Code
 
 - [StoryBoards](https://github.com/Mansari-7/GroupMeetingProjectCS321/wiki/StoryBoards)
 - [Diagrams](https://github.com/Mansari-7/GroupMeetingProjectCS321/wiki/Diagrams)
 - [AI Design Diagrams – PR #55](https://github.com/Mansari-7/GroupMeetingProjectCS321/pull/55)
+- [AI Implementation – Issue #65](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/65)
+- [Question Form Implementation – PR #71](https://github.com/Mansari-7/GroupMeetingProjectCS321/pull/71)
+- [Question Form Refinements – PR #73](https://github.com/Mansari-7/GroupMeetingProjectCS321/pull/73)
 - [Source Code](https://github.com/Mansari-7/GroupMeetingProjectCS321/tree/new_main/src)
 
 Additional individual implementation details, shared component contribution percentages, and diagram peer-review confirmations are pending team confirmation.
+
+### Consolidated Software Architecture
+
+The following diagrams illustrate the evolution of the application architecture from Deliverable 04 to Deliverable 05.
+
+#### Previous Architecture – Deliverable 04
+
+<img width="650" alt="Deliverable 04 consolidated architecture" src="https://github.com/user-attachments/assets/388986d2-1c6a-4c2e-9541-9ff23c6ec1e1" />
+
+The previous architecture separates the application into client, server, and database layers. The PreferencesBar and ResultsDisplay components communicate with server-side functionality to retrieve study sessions and manage group membership.
+
+#### Final Architecture – Deliverable 05
+
+<img width="650" alt="Deliverable 05 consolidated architecture with AI integration" src="https://github.com/user-attachments/assets/9b55b0d4-4e7e-4591-8605-002562eddf99" />
+
+The updated architecture introduces the AskAI client component and the assistant.js server action, which communicates with Ollama.
+
+The existing client, server, and SQLite database layers are retained, allowing AI assistance to extend the application without replacing its existing study session functionality.
+
+### Individual Endgame Design Diagrams
+
+#### Hajar Bouaicha
+
+- [Conceptual Class Diagram](https://github.com/Mansari-7/GroupMeetingProjectCS321/blob/hajar-ai-design-diagrams/05_Conceptual_Class_Diagram.drawio)
+- [Detailed Design Class Diagram](https://github.com/Mansari-7/GroupMeetingProjectCS321/blob/hajar-ai-design-diagrams/06_AI_Detailed_Design_Diagram.drawio)
+- [Sequence Diagram: Ask AI Assistant](https://github.com/Mansari-7/GroupMeetingProjectCS321/blob/hajar-ai-design-diagrams/07_AI_Sequence_Ask_Assistant.drawio)
+- [Sequence Diagram: View and Join Suggested Session](https://github.com/Mansari-7/GroupMeetingProjectCS321/blob/hajar-ai-design-diagrams/08_AI_Sequence_View_Join_Session.drawio)
+
+**Related Issue:** [#54](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/54)
+
+**Pull Request:** [#55](https://github.com/Mansari-7/GroupMeetingProjectCS321/pull/55)
+
+**Status:** Proposed design diagrams completed and submitted for peer review. Final alignment with the implemented AI feature and peer approval remain to be confirmed.
+
+#### Mahad Ansari
+
+- [Conceptual Class Diagram – AI Assistant](https://github.com/user-attachments/files/35825123/Conceptual.class.diagram.AI.assistant.pdf)
+- [Detailed Design Diagram – AI Assistant](https://github.com/user-attachments/files/35825156/detailed.diagram.AI.assistant.pdf)
+- [Searching for Study Groups – AI Assistant](https://github.com/user-attachments/files/35825175/Searching.for.study.groups.AI.assistant.pdf)
+- [How the Website Works – AI Assistant](https://github.com/user-attachments/files/35825179/how.does.the.website.work.AI.assistant.pdf)
+
+Additional Endgame diagrams and peer-review confirmations for the remaining team members are pending confirmation.
 
 ## 5. Software Reuse
 
@@ -182,7 +237,7 @@ No additional third-party code reuse has been identified in the collected docume
 
 **Scheduled Meeting:** Project Meeting 4  
 **Date:** November 20, 2026  
-**Time:** 4:15–4:40 PM  
+**Time:** 4:15–4:40 PM EST  
 **Format:** Zoom  
 **Feature:** [Issue #54 – AI Assistant](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/54)
 
@@ -200,13 +255,21 @@ The team discussed:
 - Supporting questions based on user stories.
 - Completing design documentation before implementation.
 
-The team identified questions requiring additional clarification from the GTA, including the expected AI scope, the three-question requirement, and whether questions should be predefined or entered as natural-language text.
+The team identified questions requiring additional clarification from the GTA, including:
+
+- The expected scope of the AI assistant.
+- How the three-question requirement should be implemented.
+- Whether questions should be predefined or entered as natural-language text.
+- How the AI assistant should access application and database information.
+- How contextual assistance indicators should behave.
 
 ### November 22 Follow-up Meeting
 
 At the time of this meeting, the team had not received a response to its follow-up questions.
 
 To avoid delaying development, the team decided to proceed with a text-based AI assistant and develop user stories and storyboards for the proposed functionality.
+
+The team agreed to focus on three questions based on user stories that the AI assistant should be able to answer reliably.
 
 Mahad planned to seek further clarification from the professor.
 
@@ -228,16 +291,34 @@ The final application includes:
 - An AI question interface.
 - Contextual AI assistance.
 
-### Main AI Components
+### Main Application Components
 
 | Component | Responsibility |
 | --- | --- |
+| PreferencesBar.jsx | Collects user preferences and updates study session results. |
+| ResultsDisplay.jsx | Displays study sessions, compatibility scores, and group membership information. |
 | Popup.jsx | AI popup interface. |
 | QuestionForm.jsx | Question input, submission, and response display. |
 | AskAI.jsx | Contextual AI assistance. |
 | assistant.js | Server-side communication with Ollama. |
+| actions.js | Server-side study session and membership operations. |
+| db.js | SQLite database access and schema management. |
 
 The AI service is accessed through a server action rather than directly from the client interface.
+
+### Database Integration
+
+The application uses SQLite to store study session, member, and topic information.
+
+The existing server-side functionality retrieves study sessions and supports joining and leaving groups through database operations.
+
+The contextual AI assistance feature uses application information passed to the server action to generate relevant responses. The AI instructions are designed to avoid inventing study sessions or compatibility information.
+
+### Repository Structure
+
+<img width="650" alt="Study Session Finder repository structure" src="https://github.com/user-attachments/assets/4ab59fa5-6565-4392-952e-79a911b2e96a" />
+
+The repository structure reflects the organization of the application into components, server-side functionality, and supporting project files.
 
 ### Product Demonstration
 
@@ -286,23 +367,55 @@ The team learned the importance of keeping the interface simple, providing clear
 
 ### Example 1: Identifying AI Interaction Scope Before Implementation
 
+**Problem identified:**
+
 During the November 21 and 22 planning meetings, the team identified uncertainty about whether the AI assistant should use predefined questions, a full chatbot, or natural-language text input.
+
+**Design decision:**
 
 The team addressed this during requirements and design planning by focusing on a text-based assistant supported by user stories and storyboards.
 
+**Benefit:**
+
 This helped establish a more focused implementation direction before coding.
+
+**Related documentation:**
+
+- [AI Assistant – Issue #54](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/54)
+- [AI Search User Story – Issue #57](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/57)
+- [AI Search Storyboard – Issue #62](https://github.com/Mansari-7/GroupMeetingProjectCS321/issues/62)
 
 **Supporting design documentation screenshot:** Pending insertion.
 
 ### Example 2: Identifying Architecture and Integration Concerns
 
+**Problem identified:**
+
 The team identified concerns about how the AI would interact with the existing application and database.
 
 Previous difficulties involving Express and Next.js also highlighted the importance of establishing a shared architecture before implementation.
 
+**Design decision:**
+
 The team agreed to develop design documentation before coding and created UML diagrams to represent the proposed AI interactions.
 
-**Supporting design documentation screenshot:** Pending insertion.
+The updated consolidated architecture separates the AI client interaction from server-side AI communication while retaining the existing database and study session functionality.
+
+**Benefit:**
+
+This separation helps maintain clearer component responsibilities and reduces the need to duplicate existing application functionality.
+
+**Supporting architecture documentation:**
+
+<img width="650" alt="Updated layered architecture showing the AI client component and server-side Ollama integration" src="https://github.com/user-attachments/assets/9b55b0d4-4e7e-4591-8605-002562eddf99" />
+
+**Related documentation:**
+
+- [Detailed AI Design Diagram](https://github.com/Mansari-7/GroupMeetingProjectCS321/blob/hajar-ai-design-diagrams/06_AI_Detailed_Design_Diagram.drawio)
+- [Ask AI Assistant Sequence Diagram](https://github.com/Mansari-7/GroupMeetingProjectCS321/blob/hajar-ai-design-diagrams/07_AI_Sequence_Ask_Assistant.drawio)
+- [AI Design Diagrams – PR #55](https://github.com/Mansari-7/GroupMeetingProjectCS321/pull/55)
+
+The consolidated architecture illustrates the implemented design. Additional documentation showing the original design-stage discussion can further support this example.
 
 ## 10. Takeaways from Implementation
 
@@ -319,7 +432,12 @@ The AI feature extended the existing product without replacing its core study se
 
 ## 11. Future Plans and Next Steps
 
-The product's future development opportunities include improving AI response reliability, expanding testing, refining the user experience, and maintaining consistency between design documentation and implementation.
+Potential future development opportunities include:
+
+- Improving AI response reliability and contextual accuracy.
+- Expanding testing of user-story-based AI questions.
+- Refining the user interface and interaction feedback.
+- Improving study session discovery and recommendation functionality.
+- Maintaining consistency between design documentation and implementation.
 
 The specific future plans discussed during the final presentation are pending team confirmation.
-
