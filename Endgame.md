@@ -22,9 +22,9 @@ The original MVP focused on preference-based study session searches, compatibili
 
 During the Endgame Sprint, the requirements were expanded to include:
 
-- An interactive AI assistant that accepts user questions.
-- Assistance with navigating the application.
-- Assistance with finding relevant study sessions.
+- An interactive AI assistant that is able to assist the user based on the position of the button.
+- Assistance with finding more relevant study rooms.
+- Assistance with explaining compatibility scoring of study groups.
 - Contextual explanations of study session information and search results.
 - Displaying AI-generated responses within the application.
 - Preserving the existing search and group membership workflow.
@@ -95,7 +95,7 @@ The team distributed Endgame responsibilities through GitHub issues, user storie
 ### Mahad Ansari
 
 - Coordinated Endgame planning and task assignments.
-- Communicated with the GTA regarding the AI feature requirements.
+- Communicated with the GTA and the professor regarding the AI feature requirements.
 - Developed an AI assistant user story and storyboard focused on application navigation.
 - Developed four AI design diagrams related to assistant instructions and understanding user questions.
 - Assigned responsibility for connecting the application to the AI service.
@@ -474,9 +474,9 @@ These storyboards represent the proposed user experiences. The final implementat
 - [ ] Confirm GTA meeting minutes and final agreed requirements (Section 6).
 - [X] Insert three product screenshots with UX explanations (Section 8).
 - [ ] Complete individual contribution details and shared contribution percentages (Section 4).
-- [ ] Confirm all individual design diagrams and peer approvals (Section 4).
-- [ ] Review and approve PR #55.
+- [X] Confirm all individual design diagrams and peer approvals (Section 4).
+- [X] Review and approve PR #55.
 - [ ] Complete supporting documentation screenshots for the two software design examples (Section 9).
-- [ ] Confirm future plans discussed during the presentation (Section 11).
+- [X] Confirm future plans discussed during the presentation (Section 11).
 - [ ] Verify final release functionality and AI responses.
 - [ ] Review the consolidated Endgame page for completeness and consistency.
