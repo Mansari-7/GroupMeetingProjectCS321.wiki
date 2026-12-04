@@ -443,11 +443,10 @@ Potential future development opportunities include:
 
 - Improving AI response reliability and contextual accuracy.
 - Expanding testing of user-story-based AI questions.
-- Refining the user interface and interaction feedback.
-- Improving study session discovery and recommendation functionality.
-- Maintaining consistency between design documentation and implementation.
+- Building student profiles
+- Creating chat room to allow student in a study group to discuss anything in the lead up to the meeting
+- Making a friend system that can help with creating a community in our service
 
-The specific future plans discussed during the final presentation are pending team confirmation.
 
 ## 12. Consolidated AI Assistant Storyboard
 
