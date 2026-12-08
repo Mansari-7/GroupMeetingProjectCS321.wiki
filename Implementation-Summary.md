@@ -8,7 +8,7 @@ Our storyboards reflect these functionalities to certain extents, such that we w
 ## v1.0+ (Deliverable 04, Deliverable 05)
 
 We used Next.js instead of pure React.js, so the repository structure looks slightly different.
-<img width="1080" height="1080" alt="studysessionfinderrepo" src="https://github.com/user-attachments/assets/4ab59fa5-6565-4392-952e-79a911b2e96a" />
+<img w-full alt="studysessionfinderrepo" src="https://github.com/user-attachments/assets/4ab59fa5-6565-4392-952e-79a911b2e96a" />
 
 ## v0.0 (Initial Sprint - Deliverable 03)
 
